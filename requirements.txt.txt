@@ -1,5 +1,5 @@
-streamlit
-pandas
-fpdf
-geopy
-requests
+streamlit>=1.30
+pandas>=2.0
+fpdf2>=2.7
+geopy>=2.4
+requests>=2.31
